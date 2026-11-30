@@ -1,5 +1,7 @@
 # Mermaid Live · 本地版
 
+在线体验：**https://zf192.github.io/mermaid-live/**
+
 一个对 [mermaid.live](https://mermaid.live) 的完整复刻：左边写 Mermaid 代码，右边实时出图。
 **完全本地运行，不联网也能用**——Mermaid 引擎已内置在 `vendor/` 里，没有任何 CDN 依赖。
 
